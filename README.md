@@ -1,9 +1,5 @@
 # NoSA: Native Dots Sparse Attention
 
-[Read the paper on alphaXiv](https://www.alphaxiv.org/abs/2612.nosa-native-dots-sparse-attention)
-
-Fanxu Meng, Cheng Qin, Zhuo Xia, and Taosong Fang
-
 ## Method
 
 ![DSA and NoSA indexer training, with forward and backward paths](figures/architecture.png)
